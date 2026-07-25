@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:paper",
+    "minecraft:note_block",
+    "minecraft:white_dye"
+  ],
+  "result": {
+    "id": "customdiscs:music_disc_al_muddaththir",
+    "count": 1
+  }
+}

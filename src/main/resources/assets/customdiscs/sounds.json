@@ -1,0 +1,138 @@
+{
+  "al_muddaththir": {
+    "sounds": [
+      {
+        "name": "customdiscs:al_muddaththir",
+        "stream": true
+      }
+    ]
+  },
+  "as_sajdah": {
+    "sounds": [
+      {
+        "name": "customdiscs:as_sajdah",
+        "stream": true
+      }
+    ]
+  },
+  "at_tahrim": {
+    "sounds": [
+      {
+        "name": "customdiscs:at_tahrim",
+        "stream": true
+      }
+    ]
+  },
+  "al_fatihah": {
+    "sounds": [
+      {
+        "name": "customdiscs:al_fatihah",
+        "stream": true
+      }
+    ]
+  },
+  "al_maidah": {
+    "sounds": [
+      {
+        "name": "customdiscs:al_maidah",
+        "stream": true
+      }
+    ]
+  },
+  "an_naml": {
+    "sounds": [
+      {
+        "name": "customdiscs:an_naml",
+        "stream": true
+      }
+    ]
+  },
+  "al_araf": {
+    "sounds": [
+      {
+        "name": "customdiscs:al_araf",
+        "stream": true
+      }
+    ]
+  },
+  "al_baqarah": {
+    "sounds": [
+      {
+        "name": "customdiscs:al_baqarah",
+        "stream": true
+      }
+    ]
+  },
+  "sad": {
+    "sounds": [
+      {
+        "name": "customdiscs:sad",
+        "stream": true
+      }
+    ]
+  },
+  "ar_rahman": {
+    "sounds": [
+      {
+        "name": "customdiscs:ar_rahman",
+        "stream": true
+      }
+    ]
+  },
+  "at_tawbah_82": {
+    "sounds": [
+      {
+        "name": "customdiscs:at_tawbah_82",
+        "stream": true
+      }
+    ]
+  },
+  "al_imran_169": {
+    "sounds": [
+      {
+        "name": "customdiscs:al_imran_169",
+        "stream": true
+      }
+    ]
+  },
+  "yasin": {
+    "sounds": [
+      {
+        "name": "customdiscs:yasin",
+        "stream": true
+      }
+    ]
+  },
+  "al_araf_2": {
+    "sounds": [
+      {
+        "name": "customdiscs:al_araf_2",
+        "stream": true
+      }
+    ]
+  },
+  "at_tawbah": {
+    "sounds": [
+      {
+        "name": "customdiscs:at_tawbah",
+        "stream": true
+      }
+    ]
+  },
+  "al_imran": {
+    "sounds": [
+      {
+        "name": "customdiscs:al_imran",
+        "stream": true
+      }
+    ]
+  },
+  "an_nisa": {
+    "sounds": [
+      {
+        "name": "customdiscs:an_nisa",
+        "stream": true
+      }
+    ]
+  }
+}

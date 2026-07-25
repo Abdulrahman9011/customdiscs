@@ -1,0 +1,18 @@
+لبناء ملف .jar جاهز للتثبيت — طريقة سطر أوامر واحد:
+
+المتطلبات:
+- JDK 21 مثبت (adoptium.net)
+- اتصال إنترنت (لتحميل Minecraft + المكتبات أول مرة فقط)
+
+الخطوات:
+1. فك ضغط هذا المجلد
+2. افتح Terminal / CMD داخل مجلد customdiscs
+3. نفذ:
+   gradle wrapper --gradle-version 8.8
+   ./gradlew build          (أو gradlew.bat build على ويندوز)
+4. الملف الجاهز:
+   build/libs/customdiscs-1.0.0.jar
+5. انسخه إلى: <مجلد ZalithLauncher>/mods/
+   تأكد أن Fabric Loader 0.16.x + Fabric API لإصدار 1.21.1 مثبتين أيضاً بنفس مجلد mods
+
+بدون خطوة 3، ما في ملف .jar نهائي — لأن التجميع (compile) نفسه بيصير على جهازك.

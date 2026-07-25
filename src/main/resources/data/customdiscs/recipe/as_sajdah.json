@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:paper",
+    "minecraft:note_block",
+    "minecraft:orange_dye"
+  ],
+  "result": {
+    "id": "customdiscs:music_disc_as_sajdah",
+    "count": 1
+  }
+}

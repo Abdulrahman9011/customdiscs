@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:paper",
+    "minecraft:note_block",
+    "minecraft:brown_dye"
+  ],
+  "result": {
+    "id": "customdiscs:music_disc_yasin",
+    "count": 1
+  }
+}

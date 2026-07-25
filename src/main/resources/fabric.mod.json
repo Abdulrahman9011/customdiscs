@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "customdiscs",
+  "version": "${version}",
+  "name": "Custom Discs",
+  "description": "Adds custom music discs with your own sounds.",
+  "authors": ["Abdulrahman"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/customdiscs/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.customdiscs.CustomDiscs"],
+    "client": ["net.customdiscs.CustomDiscsClient"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

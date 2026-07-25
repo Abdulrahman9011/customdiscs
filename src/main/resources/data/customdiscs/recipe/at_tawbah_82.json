@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:paper",
+    "minecraft:note_block",
+    "minecraft:purple_dye"
+  ],
+  "result": {
+    "id": "customdiscs:music_disc_at_tawbah_82",
+    "count": 1
+  }
+}
